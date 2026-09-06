@@ -1,4 +1,3 @@
-# AI agents
 
 MD Kanban is built for agents. Tasks are plain markdown files, so any agent that can read and write files can manage your board. You watch the board while the agent works.
 
