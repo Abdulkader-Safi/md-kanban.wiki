@@ -1,5 +1,3 @@
-# MD Kanban wiki
-
 A project kanban that tracks what your AI agents are doing. Each project is a folder, each task is a markdown file, and your agents read and write those files directly.
 
 Start here:
